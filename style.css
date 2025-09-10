@@ -1,0 +1,127 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap');
+
+body {
+  font-family: 'Inter', sans-serif;
+  background: #f4f7fa;
+  color: #333;
+  margin: 20px;
+  line-height: 1.5;
+  animation: fadeInUp 0.5s ease forwards;
+}
+
+/* Überschriften */
+h1, h2 {
+  color: #0077aa;
+  margin-bottom: 0.5em;
+  font-weight: 600;
+  animation: fadeInUp 0.5s ease forwards;
+}
+
+/* Links als Buttons */
+a, button {
+  background-color: #0099cc;
+  color: white;
+  border: none;
+  padding: 10px 16px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+  text-decoration: none;
+  display: inline-block;
+  transition: background-color 0.3s ease;
+  user-select: none;
+  animation: fadeInUp 0.5s ease forwards;
+}
+
+a:hover, button:hover {
+  background-color: #0077aa;
+}
+
+/* Formular-Inputs */
+input[type="text"],
+input[type="password"],
+input[type="number"],
+select {
+  width: 100%;
+  max-width: 300px;
+  padding: 8px 10px;
+  margin: 0.5em 0 1em 0;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 1em;
+  transition: border-color 0.3s ease;
+}
+
+input[type="text"]:focus,
+input[type="password"]:focus,
+input[type="number"]:focus,
+select:focus {
+  outline: none;
+  border-color: #0099cc;
+  box-shadow: 0 0 6px #66ccff;
+}
+
+/* Tabellen */
+table {
+  border-collapse: collapse;
+  width: 100%;
+  max-width: 900px;
+  margin-top: 1em;
+  animation: fadeInUp 0.6s ease forwards;
+}
+
+th, td {
+  border: 1px solid #ddd;
+  padding: 12px 15px;
+  text-align: left;
+}
+
+th {
+  background-color: #0099cc;
+  color: white;
+  font-weight: 600;
+}
+
+tr:hover {
+  background-color: #e0f7ff;
+  transition: background-color 0.3s ease;
+}
+
+/* Favoriten Stern (wenn du einen Stern als Unicode benutzt) */
+.fav-star {
+  color: #ccc;
+  cursor: pointer;
+  transition: color 0.3s ease;
+  font-size: 1.2em;
+  user-select: none;
+  animation: pulse 2s infinite alternate;
+}
+.fav-star.active {
+  color: #00d4ff;
+  animation: none;
+}
+
+/* Animationen */
+@keyframes fadeInUp {
+  0% {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes pulse {
+  0% {
+    transform: scale(1);
+    color: #00d4ff;
+  }
+  100% {
+    transform: scale(1.1);
+    color: #0099cc;
+  }
+}
+
+    
